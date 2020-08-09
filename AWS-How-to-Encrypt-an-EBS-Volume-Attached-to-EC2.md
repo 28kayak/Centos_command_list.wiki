@@ -98,3 +98,16 @@ xvda    202:0    0    8G  0 disk
 xvdf    202:80   0  100G  0 disk 
 [root@ip-172-31-38-189 /]# 
 ```
+After deleting the Volume from AWS console, we are no longer able to see it.
+```sh
+[root@ip-172-31-38-189 /]# lsblk
+NAME    MAJ:MIN RM SIZE RO TYPE MOUNTPOINT
+xvda    202:0    0   8G  0 disk 
+`-xvda1 202:1    0   8G  0 part /
+[root@ip-172-31-38-189 /]# 
+[root@ip-172-31-38-189 /]# 
+[root@ip-172-31-38-189 /]# cd filesystem/
+[root@ip-172-31-38-189 filesystem]# ls
+[root@ip-172-31-38-189 filesystem]# 
+# shows empty directory
+```
